@@ -14,10 +14,11 @@
         </aside>
         <main>
         <!--main begin -->
-            <section class="inputform">
+            <section class="verifyform">
                 <div class="top-bar">
                     <h1>注册确认</h1>
-                </div>
+                </div><br/>
+
                 <%
                     request.setCharacterEncoding("utf-8");
                     String uName =request.getParameter("username");
@@ -39,6 +40,22 @@
                         <td>个人简介：</td><td><%=uResume %></td>
                     </tr>
                 </table>
+
+                <form action="doRegister.jsp" method="post">
+                    <div style="display:none">
+                        用户名：
+                        <input type="text" name="username" value="<%=uName%>"/><br/>
+                        密&nbsp;&nbsp;码：
+                        <input type="text" name="password" value="<%=uPwd %>"/><br/>
+                        性&nbsp;&nbsp;别：
+                        <input type="text" name="gender" value="<%=uGender%>"/><br/>
+                        个人简介<br>
+                        <textarea name="resume" cols="20" rows="6"><%=uResume%></textarea>
+                        <br/><br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    </div>
+                    <input class="btn" type="submit" value="注册"></input>
+                    <a href="javascript:history.go(-1)" >返回</a><br/>
+                </form>
             </section>
         <!--main end -->
         </main>

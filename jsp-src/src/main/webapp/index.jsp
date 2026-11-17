@@ -40,6 +40,10 @@
       <a href="/jsp-base/lab6/">第 06 章 · Cookie 与 Session</a>
       <div class="desc">第 06 章 · Cookie 读写 · Session 猜数游戏</div>
     </li>
+    <li data-chapter="07">
+      <a href="/jsp-base/lab7/">第 07 章 · 数据库访问</a>
+      <div class="desc">第 07 章 · JDBC 注册/登录查库 · 用户列表</div>
+    </li>
     <!-- NEW_HW_HERE -->
   </ul>
 </body>
