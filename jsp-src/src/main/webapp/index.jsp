@@ -44,6 +44,10 @@
       <a href="/jsp-base/lab7/">第 07 章 · 数据库访问</a>
       <div class="desc">第 07 章 · JDBC 注册/登录查库 · 用户列表</div>
     </li>
+    <li data-chapter="08">
+      <a href="/jsp-base/lab8/">第 08 章 · 重构程序功能</a>
+      <div class="desc">第 08 章 · JavaBean 重构 · DAO 接口与实现分离</div>
+    </li>
     <!-- NEW_HW_HERE -->
   </ul>
 </body>
