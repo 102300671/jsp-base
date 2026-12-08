@@ -48,6 +48,10 @@
       <a href="/jsp-base/lab8/">第 08 章 · 重构程序功能</a>
       <div class="desc">第 08 章 · JavaBean 重构 · DAO 接口与实现分离</div>
     </li>
+        <li data-chapter="09">
+      <a href="/jsp-base/lab9/">第 09 章 · 新闻模块</a>
+      <div class="desc">第 09 章 · JavaBean 猜数游戏 · 新闻管理（News/NewsDAO）</div>
+    </li>
     <!-- NEW_HW_HERE -->
   </ul>
 </body>
