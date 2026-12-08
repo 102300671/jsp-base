@@ -171,3 +171,61 @@ aside li {
     line-height: 22px;
     font-size: 12px;
 }
+/* ---- 新闻模块（第6章 6.4 节）：管理表格与发布/阅读页 ---- */
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.top-bar h1 {
+    font-size: 20px;
+    margin: 0 0 12px 0;
+}
+.top-bar span a {
+    font-size: 14px;
+    color: #1e50a2;
+    text-decoration: none;
+}
+.top-bar span a:hover { text-decoration: underline; }
+
+.table table.listing {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 24px;
+}
+.table table.listing th,
+.table table.listing td {
+    border: 1px solid #dcdcdc;
+    padding: 6px 8px;
+}
+.table table.listing th {
+    background: #f2f6fa;
+    color: #2c3e50;
+    font-weight: normal;
+}
+.table table.listing td.title a {
+    color: #1e50a2;
+    text-decoration: none;
+}
+.table table.listing td.title a:hover { text-decoration: underline; }
+.table table.listing td.ntime { color: #888; white-space: nowrap; }
+.table table.listing th:nth-child(2) { width: auto; }
+.table table.listing th:nth-child(3),
+.table table.listing td.ntime { width: 170px; }
+.table table.listing th:nth-child(4),
+.table table.listing th:nth-child(5) { width: 56px; text-align: center; }
+.table table.listing td:nth-child(4),
+.table table.listing td:nth-child(5) { text-align: center; }
+.table table.listing img { vertical-align: middle; border: 0; }
+
+article h1 { font-size: 22px; margin: 0 0 10px; }
+.news_time { border-bottom: 1px solid #dcdcdc; padding-bottom: 8px; margin-bottom: 16px; color: #888; font-size: 13px; }
+.news_time .right-t { float: right; }
+.news_time .left-t { float: left; }
+.clear { clear: both; }
+.left_zw { line-height: 1.9; font-size: 15px; margin-bottom: 24px; }
+.div624 { border-top: 1px dashed #dcdcdc; padding-top: 10px; }
+.div624 h4 { font-size: 14px; }
+.div624 h4 img { vertical-align: middle; }
+.padding-left20 { padding-left: 20px; }

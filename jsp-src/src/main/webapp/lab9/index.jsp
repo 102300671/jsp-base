@@ -19,26 +19,40 @@
 <body>
     <p><a class="back" href="/jsp-base/">← 返回课程导航</a></p>
     <h1>Lab9 新闻模块开发 · JavaBean 实战</h1>
-    <p>用第 6 章学到的 JavaBean，把猜数游戏重写一遍，并开发新闻模块的新闻管理与新闻阅读。</p>
+    <p>用第 6 章学到的 JavaBean，把猜数游戏重写一遍，并实现新闻模块的新闻管理、阅读、发布功能。</p>
     <ol>
         <li>猜数游戏 JavaBean 版（程序 6.13–6.14，对应教材 demo06）
             <ul>
                 <li>GuessGame.java<span class="desc">— 程序6.13：把答案、次数、结果、提示语封装成 Bean</span></li>
                 <li>guessNumber.jsp<span class="desc">— 程序6.14：scope="session" + setProperty "*" + getProperty</span></li>
-                <li><a href="/jsp-base/lab8/demo06/guessNumber.jsp">→ 运行：guessNumber.jsp</a><span class="desc">（输入数字点"送出"；猜中后计数清零，可再玩）</span></li>
+                <li><a href="/jsp-base/lab8/demo06/guessNumber.jsp">→ 运行：guessNumber.jsp</a></li>
             </ul>
         </li>
-        <li>新闻模块（程序 6.15–6.17，改写 newsPub）
+        <li>新闻管理（程序 6.15–6.17）
             <ul>
-                <li>News.java<span class="desc">— 程序6.15：新闻实体 Bean，对应 news 表字段</span></li>
-                <li>NewsDAO.java<span class="desc">— 程序6.16：getAllNews() / insert() / getByID() / getNowStr()</span></li>
-                <li>manageNews.jsp<span class="desc">— 程序6.17：新闻管理页，表格列出标题、发布时间及修改/删除链接</span></li>
+                <li>News.java<span class="desc">— 程序6.15：新闻实体 Bean</span></li>
+                <li>NewsDAO.java<span class="desc">— 程序6.16：getAllNews / insert / getByID / getNowStr（另补 increaseAc / getRelate / update / delete）</span></li>
+                <li>manageNews.jsp<span class="desc">— 程序6.17：新闻管理列表</span></li>
                 <li><a href="/jsp-base/newsPub/manageNews.jsp">→ 运行：manageNews.jsp</a></li>
             </ul>
         </li>
+        <li>新闻发布（程序 6.18–6.21）
+            <ul>
+                <li>Newstype.java、NewstypeDAO.java<span class="desc">— 程序6.19–6.20：类别实体与类别查询</span></li>
+                <li>addNews.jsp<span class="desc">— 程序6.18：发布表单（类别下拉框来自 newtype 表）</span></li>
+                <li>doAddNews.jsp<span class="desc">— 程序6.21：setProperty "*" 后调用 newsDAO.insert(news)</span></li>
+                <li><a href="/jsp-base/newsPub/addNews.jsp">→ 运行：addNews.jsp</a></li>
+            </ul>
+        </li>
+        <li>新闻阅读（程序 6.22）
+            <ul>
+                <li>dispNews.jsp<span class="desc">— 按 id 取新闻、点击次数 +1、底部列同关键字的相关新闻</span></li>
+                <li><a href="/jsp-base/newsPub/dispNews.jsp?id=1">→ 运行：dispNews.jsp（id=1）</a></li>
+            </ul>
+        </li>
     </ol>
-    <p class="note">程序 6.18–6.22（发布/阅读/修改/删除新闻、NewsType）为选做，本页未实现；
-        因此 manageNews.jsp 里的"发布新闻 / 修改 / 删除 / 标题链接"暂时指向尚未创建的页面。
-        数据库表见 <code>jsp-src/sql/newsdb.sql</code>（news、newtype 及演示数据）。</p>
+    <p class="note">另外补了教材留给读者练习的"修改/删除"：<code>modiNews.jsp</code> + <code>doModiNews.jsp</code>、
+        <code>daleteNews.jsp</code>（沿用教材里 manageNews 的链接名），管理页的图标链接现在都能用。
+        数据库表与演示数据见 <code>jsp-src/sql/newsdb.sql</code>。</p>
 </body>
 </html>

@@ -74,3 +74,11 @@ select * from (
            'admin' as author, '2021-09-04 16:18:52' as pubtime,
            '图书馆' as keyword, '' as note, 1 as newstype, 7 as acnumber
 ) t where not exists (select 1 from news where title = '图书馆积极开展"微平台"建设');
+
+insert into news (title, content, author, pubtime, keyword, note, newstype, acnumber)
+select * from (
+    select '人工智能是科技创新的下一个"超级风口"' as title,
+           '业内普遍认为，人工智能正成为科技创新的下一个"超级风口"，产业生态加速成型。' as content,
+           'admin' as author, '2021-09-05 09:20:31' as pubtime,
+           '人工智能' as keyword, '' as note, 2 as newstype, 5 as acnumber
+) t where not exists (select 1 from news where title = '人工智能是科技创新的下一个"超级风口"');
